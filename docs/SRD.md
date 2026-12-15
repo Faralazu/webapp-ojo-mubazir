@@ -5,6 +5,7 @@
 | Atribut | Detail |
 | :--- | :--- |
 | **Nama Sistem** | **Ojo Mubazir** Web Application (`webapp-ojo-mubazir`) |
+| **Link Aplikasi Web (Live)** | [https://webapp-ojo-mubazir.vercel.app](https://webapp-ojo-mubazir.vercel.app) |
 | **Repository GitHub** | [https://github.com/Faralazu/webapp-ojo-mubazir](https://github.com/Faralazu/webapp-ojo-mubazir) |
 | **Pola Arsitektur** | Modular Client-First SPA + Cross-Tab Real-Time Sync Adapter (`localStorage` + `BroadcastChannel`, Extensible Realtime Transport) |
 | **Status** | Terverifikasi & Siap Rilis Publik |

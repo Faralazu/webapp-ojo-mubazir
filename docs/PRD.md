@@ -5,6 +5,7 @@
 | Atribut | Detail |
 | :--- | :--- |
 | **Nama Proyek** | **Ojo Mubazir** — Platform Makanan Diskon & Berbagi Pangan Sidoarjo |
+| **Link Aplikasi Web (Live)** | [https://webapp-ojo-mubazir.vercel.app](https://webapp-ojo-mubazir.vercel.app) |
 | **Repository GitHub** | [https://github.com/Faralazu/webapp-ojo-mubazir](https://github.com/Faralazu/webapp-ojo-mubazir) |
 | **Platform Target** | Responsive Web App (Desktop/Laptop & Mobile HP) |
 | **Target Pengguna** | Masyarakat Umum, Pelaku Kuliner/UMKM, Relawan, Pengurus Panti/Posko, & Mitra CSR di Kabupaten Sidoarjo |

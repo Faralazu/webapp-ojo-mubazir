@@ -9,6 +9,7 @@
 [![MapLibre GL](https://img.shields.io/badge/MapLibre_GL-Peta_Lokasi-0D5C54?style=flat-square)](https://maplibre.org/)
 [![Vitest](https://img.shields.io/badge/Vitest-14%2F14_Passed-6E9F18?style=flat-square&logo=vitest&logoColor=white)](https://vitest.dev/)
 
+- **Link Aplikasi Web (Live):** [https://webapp-ojo-mubazir.vercel.app](https://webapp-ojo-mubazir.vercel.app)
 - **Repository GitHub:** [https://github.com/Faralazu/webapp-ojo-mubazir](https://github.com/Faralazu/webapp-ojo-mubazir)
 - **Prasyarat Lokal:** Node.js `v20+` (diuji bersih pada `v24.21.0`) — tanpa instalasi paket global.
 
