@@ -1,0 +1,94 @@
+@import 'maplibre-gl/dist/maplibre-gl.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif;
+    background-color: #F4F7F6;
+    color: #142220;
+    margin: 0;
+    padding: 0;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #0D5C54;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.delta-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.delta-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.delta-scroll::-webkit-scrollbar-thumb {
+  background: #C4D4D0;
+  border-radius: 9999px;
+}
+
+.delta-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9CB3AE;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 11px !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  color: #516460 !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (max-width: 1023px) {
+  .maplibregl-ctrl-bottom-right,
+  .maplibregl-ctrl-bottom-left {
+    bottom: 92px !important;
+  }
+}
+
+@keyframes softPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.45;
+  }
+}
+
+.pulse-ring {
+  animation: softPulse 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulse-ring {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+  }
+}
